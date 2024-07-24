@@ -46,7 +46,6 @@ lancedb/
 .tmp
 
 
-.env
 build.zip
 
 .turbo
@@ -66,3 +65,5 @@ ragtest/
 .ragtest/
 .pipelines
 .pipeline
+config.bat
+node_modules
